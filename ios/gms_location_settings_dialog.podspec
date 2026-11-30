@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'gms_location_settings_dialog'
-  s.version          = '1.0.0'
+  s.version          = '1.1.0'
   s.summary          = 'Flutter plugin for GMS location settings dialog (Android) and location service status (iOS).'
   s.description      = <<-DESC
     Shows the Google Play Services in-app dialog to enable GPS on Android via
@@ -11,7 +11,8 @@ Pod::Spec.new do |s|
   s.license          = { :type => 'MIT', :file => '../LICENSE' }
   s.author           = { 'anttonijulio' => 'antonijulio76@gmail.com' }
   s.source           = { :path => '.' }
-  s.source_files     = 'Classes/**/*'
+  s.source_files     = 'gms_location_settings_dialog/Sources/gms_location_settings_dialog/**/*'
+  s.resource_bundles = {'gms_location_settings_dialog_privacy' => ['gms_location_settings_dialog/Sources/gms_location_settings_dialog/PrivacyInfo.xcprivacy']}
   s.dependency 'Flutter'
   s.platform         = :ios, '12.0'
   s.pod_target_xcconfig = {
